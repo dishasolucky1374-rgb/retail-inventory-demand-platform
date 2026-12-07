@@ -1,0 +1,10 @@
+{
+  "name": "retailiq-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Retail Inventory & Demand Management Platform",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "check": "node --check app.js"
+  }
+}
